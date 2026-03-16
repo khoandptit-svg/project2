@@ -1,0 +1,19 @@
+n = int(input())
+
+for i in range(n):
+    print(chr(ord("A")+i), end = "")
+print()
+
+for i in range (26-n , 26) :
+    print(chr(ord("A")+i), end = "")
+print()
+
+for i in range(n) :
+    print(chr(ord("a")+i), end = "")
+print()
+
+for i in range (26-n , 26):
+    print(chr(ord("a")+i), end="")
+
+
+

@@ -1,0 +1,5 @@
+string = input("Nhập chuỗi : ")
+string_list = string.split(" ")
+print(string_list)
+list = "-".join(string_list)
+print(list)

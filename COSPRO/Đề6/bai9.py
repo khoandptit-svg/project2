@@ -1,0 +1,5 @@
+n = int(input())
+arr = list(map(int, input().split()))
+print(sum(arr))
+tb = sum(arr) / len(arr)
+print(round(tb,1))
